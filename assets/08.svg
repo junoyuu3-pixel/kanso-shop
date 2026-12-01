@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f2f3"/><stop offset="1" stop-color="#e2e5e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <ellipse cx="600" cy="960" rx="320" ry="40" fill="#1a1a18" opacity="0.07"/>
+  <!-- X-frame -->
+  <rect x="452" y="620" width="52" height="330" rx="20" fill="#c3c8ce" transform="rotate(-32 478 785)"/>
+  <rect x="696" y="620" width="52" height="330" rx="20" fill="#c3c8ce" transform="rotate(32 722 785)"/>
+  <!-- laptop on top -->
+  <path d="M356 566 h488 l40 64 h-568 z" fill="#3b414c"/>
+  <rect x="356" y="630" width="560" height="36" rx="10" fill="#2c313a"/>
+  <rect x="446" y="300" width="308" height="272" rx="16" fill="#2c3138"/>
+  <rect x="462" y="316" width="276" height="238" rx="10" fill="#dde3ea"/>
+</svg>
