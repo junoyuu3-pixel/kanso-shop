@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4efe7"/><stop offset="1" stop-color="#e9e1d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <!-- top-down desk pad, dual layer -->
+  <rect x="272" y="430" width="656" height="392" rx="34" fill="#8f6f52" opacity="0.35"/>
+  <rect x="300" y="450" width="600" height="352" rx="30" fill="#b08968"/>
+  <rect x="326" y="476" width="548" height="300" rx="20" fill="none" stroke="#7d5a40" stroke-width="4" stroke-dasharray="14 12" opacity="0.7"/>
+  <!-- stitch corner accents -->
+  <rect x="318" y="468" width="40" height="4" rx="2" fill="#7d5a40" opacity="0.5"/>
+</svg>
