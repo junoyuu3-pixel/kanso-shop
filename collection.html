@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — KANSO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="announce">Free U.S. shipping on orders over $50 &nbsp;·&nbsp; Trial store — checkout is disabled</div>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="index.html">KANSO<span>®</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="collection.html" class="active">Shop</a>
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#why">Why Kanso</a>
+      </div>
+      <div class="nav-right">
+        <button class="cart-btn" data-open-cart>Bag (<span data-cart-count>0</span>)</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container page-head">
+    <p class="kicker">SHOP ALL</p>
+    <h1 class="page-title">The Collection</h1>
+    <p class="page-sub">Considered essentials with clear purpose — from your laptop to your carry-on.</p>
+  </section>
+
+  <section class="container">
+    <div class="filters" data-filters>
+      <button class="chip active" data-filter="All">All</button>
+      <button class="chip" data-filter="Laptop &amp; Tablet">Laptop &amp; Tablet</button>
+      <button class="chip" data-filter="Phone Stands">Phone Stands</button>
+      <button class="chip" data-filter="Desk Organization">Desk Organization</button>
+      <button class="chip" data-filter="Lifestyle Accessories">Lifestyle Accessories</button>
+    </div>
+    <div class="grid" data-slot="collection"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">KANSO<span>®</span></a>
+        <p>Thoughtful essentials for a calmer desk. Designed for work, life and everything in between.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="collection.html">All products</a>
+        <a href="collection.html?cat=Laptop%20%26%20Tablet">Laptop &amp; Tablet</a>
+        <a href="collection.html?cat=Phone%20Stands">Phone Stands</a>
+        <a href="collection.html?cat=Desk%20Organization">Desk Organization</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#why">Why Kanso</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Note</h4>
+        <p class="footer-note">This is a trial/demo storefront. Product images are placeholders and checkout is intentionally disabled.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Kanso Studio. All rights reserved.</span>
+      <span>Currency: USD</span>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" data-cart-overlay></div>
+  <aside class="cart-drawer" data-cart-drawer>
+    <div class="cart-head">
+      <h3>Your Bag (<span data-cart-count>0</span>)</h3>
+      <button class="cart-close" data-close-cart>✕</button>
+    </div>
+    <div class="cart-body" data-cart-body></div>
+    <div class="cart-foot" data-cart-foot></div>
+  </aside>
+
+  <div class="toast" data-toast></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
