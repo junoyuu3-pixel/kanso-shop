@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — KANSO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="announce">Free U.S. shipping on orders over $50 &nbsp;·&nbsp; Trial store — checkout is disabled</div>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="index.html">KANSO<span>®</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Shop</a>
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#why">Why Kanso</a>
+      </div>
+      <div class="nav-right">
+        <button class="cart-btn" data-open-cart>Bag (<span data-cart-count>0</span>)</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container product" data-product>
+    <div class="product-gallery">
+      <img data-product-img src="" alt="Product image">
+    </div>
+    <div class="product-info">
+      <p class="kicker" data-product-cat></p>
+      <h1 class="product-name" data-product-name></h1>
+      <p class="product-price" data-product-price></p>
+      <p class="product-desc" data-product-desc></p>
+
+      <div class="variant-block">
+        <p class="variant-label">Finish</p>
+        <div class="variants">
+          <button class="chip variant active">Silver</button>
+          <button class="chip variant">Graphite</button>
+          <button class="chip variant">Natural Wood</button>
+        </div>
+      </div>
+
+      <div class="buy-row">
+        <div class="qty">
+          <button data-qty-minus>−</button>
+          <span data-qty>1</span>
+          <button data-qty-plus>+</button>
+        </div>
+        <button class="btn btn-dark btn-buy" data-add-to-cart>Add to Bag</button>
+      </div>
+
+      <p class="buy-note">Trial version — products can be added to the bag but checkout is disabled.</p>
+
+      <div class="accordions">
+        <details open>
+          <summary>Details</summary>
+          <p data-product-details></p>
+        </details>
+        <details>
+          <summary>Shipping &amp; Returns</summary>
+          <p>Orders are prepared within 1–2 business days. Free returns within 30 days. (Demo copy — no real fulfillment.)</p>
+        </details>
+        <details>
+          <summary>Care</summary>
+          <p>Wipe with a soft, dry cloth. Avoid harsh cleaners and prolonged moisture.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-head row">
+      <div>
+        <p class="kicker">YOU MAY ALSO LIKE</p>
+        <h2>Keep exploring</h2>
+      </div>
+    </div>
+    <div class="grid" data-slot="related"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">KANSO<span>®</span></a>
+        <p>Thoughtful essentials for a calmer desk. Designed for work, life and everything in between.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="collection.html">All products</a>
+        <a href="collection.html?cat=Laptop%20%26%20Tablet">Laptop &amp; Tablet</a>
+        <a href="collection.html?cat=Phone%20Stands">Phone Stands</a>
+        <a href="collection.html?cat=Desk%20Organization">Desk Organization</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="index.html#story">Our Story</a>
+        <a href="index.html#why">Why Kanso</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Note</h4>
+        <p class="footer-note">This is a trial/demo storefront. Product images are placeholders and checkout is intentionally disabled.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Kanso Studio. All rights reserved.</span>
+      <span>Currency: USD</span>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" data-cart-overlay></div>
+  <aside class="cart-drawer" data-cart-drawer>
+    <div class="cart-head">
+      <h3>Your Bag (<span data-cart-count>0</span>)</h3>
+      <button class="cart-close" data-close-cart>✕</button>
+    </div>
+    <div class="cart-body" data-cart-body></div>
+    <div class="cart-foot" data-cart-foot></div>
+  </aside>
+
+  <div class="toast" data-toast></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
